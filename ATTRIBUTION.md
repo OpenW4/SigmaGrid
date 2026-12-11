@@ -47,6 +47,20 @@ Generated-in-code art is original and has no file to list: the UI icon set (`cra
 | `assets/app-icon/nightly-provenance.json` | GridCraft contributors | original (written by `packaging/nightly-icons.py`) | MIT OR Apache-2.0 | Hashes and method of the nightly icon derivatives |
 | `assets/app-icon/README.md` | GridCraft contributors | original | MIT OR Apache-2.0 | Icon documentation |
 | `assets/app-icon/LICENSE.txt` | (licence text) | original | — | Licence of the app icon files |
+| `assets/sigmagrid-icon/sigmagrid.svg` | OpenW4 | Original SigmaGrid icon kit supplied by OpenW4 | MIT OR Apache-2.0 | Master SVG, copied unmodified |
+| `assets/sigmagrid-icon/sigmagrid-1024.png` | OpenW4 | Original SigmaGrid icon kit supplied by OpenW4 | MIT OR Apache-2.0 | 1024 px PNG, copied unmodified |
+| `assets/sigmagrid-icon/sigmagrid-macos-512.png` | OpenW4 | Original SigmaGrid icon kit supplied by OpenW4 | MIT OR Apache-2.0 | macOS PNG, copied unmodified |
+| `assets/sigmagrid-icon/sigmagrid.icns` | OpenW4 | Original SigmaGrid icon kit supplied by OpenW4 | MIT OR Apache-2.0 | macOS bundle icon, copied unmodified |
+| `assets/sigmagrid-icon/sigmagrid.ico` | OpenW4 | Original SigmaGrid icon kit supplied by OpenW4 | MIT OR Apache-2.0 | Windows icon, copied unmodified |
+| `assets/sigmagrid-icon/hicolor/16x16/apps/org.openw4.sigmagrid.png` | OpenW4 | Original SigmaGrid icon kit supplied by OpenW4 | MIT OR Apache-2.0 | Linux hicolor PNG, copied unmodified |
+| `assets/sigmagrid-icon/hicolor/24x24/apps/org.openw4.sigmagrid.png` | OpenW4 | Original SigmaGrid icon kit supplied by OpenW4 | MIT OR Apache-2.0 | Linux hicolor PNG, copied unmodified |
+| `assets/sigmagrid-icon/hicolor/32x32/apps/org.openw4.sigmagrid.png` | OpenW4 | Original SigmaGrid icon kit supplied by OpenW4 | MIT OR Apache-2.0 | Linux hicolor PNG, copied unmodified |
+| `assets/sigmagrid-icon/hicolor/48x48/apps/org.openw4.sigmagrid.png` | OpenW4 | Original SigmaGrid icon kit supplied by OpenW4 | MIT OR Apache-2.0 | Linux hicolor PNG, copied unmodified |
+| `assets/sigmagrid-icon/hicolor/64x64/apps/org.openw4.sigmagrid.png` | OpenW4 | Original SigmaGrid icon kit supplied by OpenW4 | MIT OR Apache-2.0 | Linux hicolor PNG, copied unmodified |
+| `assets/sigmagrid-icon/hicolor/128x128/apps/org.openw4.sigmagrid.png` | OpenW4 | Original SigmaGrid icon kit supplied by OpenW4 | MIT OR Apache-2.0 | Linux hicolor PNG, copied unmodified |
+| `assets/sigmagrid-icon/hicolor/256x256/apps/org.openw4.sigmagrid.png` | OpenW4 | Original SigmaGrid icon kit supplied by OpenW4 | MIT OR Apache-2.0 | Linux hicolor PNG, copied unmodified |
+| `assets/sigmagrid-icon/hicolor/512x512/apps/org.openw4.sigmagrid.png` | OpenW4 | Original SigmaGrid icon kit supplied by OpenW4 | MIT OR Apache-2.0 | Linux hicolor PNG, copied unmodified |
+| `assets/sigmagrid-icon/hicolor/scalable/apps/org.openw4.sigmagrid.svg` | OpenW4 | Original SigmaGrid icon kit supplied by OpenW4 | MIT OR Apache-2.0 | Linux hicolor SVG, copied unmodified |
 | `docs/images/hero-sales.png` | GridCraft contributors | screenshot of GridCraft rendered offscreen (`crates/ui-egui/examples/snapshot.rs`) showing an original sample workbook | MIT OR Apache-2.0 | README screenshot; no third-party content |
 | `docs/images/budget.png` | GridCraft contributors | screenshot of GridCraft rendered offscreen (`crates/ui-egui/examples/snapshot.rs`) showing an original sample workbook | MIT OR Apache-2.0 | README screenshot; no third-party content |
 | `docs/images/grades-formulas.png` | GridCraft contributors | screenshot of GridCraft rendered offscreen (`crates/ui-egui/examples/snapshot.rs`) showing an original sample workbook | MIT OR Apache-2.0 | README screenshot; no third-party content |
