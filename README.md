@@ -1,26 +1,16 @@
 <p align="center">
-  <a href="https://getartcraft.com/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="docs/brand/artcraft-logo-white.svg">
-      <img alt="ArtCraft" src="docs/brand/artcraft-logo.svg" width="200">
-    </picture>
-  </a>
+  <img src="assets/sigmagrid-icon/hicolor/256x256/apps/org.openw4.sigmagrid.png" width="128" height="128" alt="SigmaGrid logo">
+</p>
+
+<h1 align="center">SigmaGrid</h1>
+
+<p align="center">
+  <b>The open-source spreadsheet application for SigmaOffice, built in Rust.</b>
 </p>
 
 <p align="center">
-  <img src="assets/app-icon/hicolor/256x256/apps/ai.storyteller.gridcraft.png" width="128" height="128" alt="GridCraft icon: a spreadsheet page on a green tile">
-</p>
-
-<h1 align="center">GridCraft</h1>
-
-<p align="center">
-  <b>Spreadsheets and data; an open-source, high-performance modern spreadsheet application, built in pure Rust.</b>
-</p>
-
-<p align="center">
-  A fast, open-source, clean-room take on modern spreadsheet workflows. It runs natively on macOS,
-  Windows, Linux and BSD, and in the browser via WebAssembly.<br>
-  <i>By the ArtCraft team.</i>
+  Developed by <a href="https://github.com/OpenW4">OpenW4</a> and based on
+  <a href="https://github.com/storytold/gridcraft">GridCraft</a>.
 </p>
 
 <p align="center">
@@ -38,12 +28,13 @@
 </p>
 
 <p align="center">
-  <a href="https://getartcraft.com/apps/gridcraft"><b>GridCraft on getartcraft.com</b></a> ·
-  <a href="https://getartcraft.com/">ArtCraft</a> ·
-  <a href="https://getartcraft.com/apps">All Crafting Apps</a>
+  <a href="https://github.com/OpenW4/SigmaGrid/issues">Issues</a> ·
+  <a href="https://github.com/OpenW4/SigmaGrid/releases">Releases</a>
 </p>
 
-<br>
+> [!NOTE]
+> The rebrand is in progress. The running application, CLI, packages and update configuration
+> still use GridCraft names or settings. See the [rebranding checklist](docs/rebranding-icon-kit.md).
 
 <p align="center">
   <img src="docs/images/hero-sales.png" alt="GridCraft showing a quarterly sales dashboard: a styled table with banded rows, filter buttons, a totals row, data bars, arrow icons and sparklines, next to a clustered column chart and a pie chart" width="100%">
@@ -57,12 +48,12 @@
 
 <p align="center">
   <a href="#a-look-around">A look around</a> ·
-  <a href="#why-gridcraft">Why GridCraft</a> ·
+  <a href="#features">Features</a> ·
   <a href="#quick-start">Quick start</a> ·
   <a href="#for-agents-mcp-cli-and-the-control-channel">For agents</a> ·
   <a href="#architecture">Architecture</a> ·
   <a href="#roadmap">Roadmap</a> ·
-  <a href="#the-crafting-apps">The Crafting Apps</a> ·
+  <a href="#downloads">Downloads</a> ·
   <a href="#license-and-credits">License and credits</a>
 </p>
 
@@ -83,7 +74,7 @@
 </tr>
 </table>
 
-## Why GridCraft
+## Features
 
 - **Familiar.** Ribbon, formula bar, Name Box, sheet tabs, keyboard shortcuts, fill handle,
   point-mode formula entry with coloured references, Format Cells, Paste Special,
@@ -217,7 +208,12 @@ numbers and estimates are in [ROADMAP.md](ROADMAP.md); the ranked work list is [
 
 ## Downloads
 
-**Download GridCraft** from GitHub: the [latest release](https://github.com/storytold/gridcraft/releases/latest) has every build listed below, and [all releases](https://github.com/storytold/gridcraft/releases) has earlier versions and their notes. `<ver>` in the file names is the version number, and `SHA256SUMS.txt` lists a checksum for every file.
+For SigmaGrid release availability, see [OpenW4/SigmaGrid releases](https://github.com/OpenW4/SigmaGrid/releases).
+To try this branch before its packaging is rebranded, follow [Quick start](#quick-start).
+
+The packages below are **upstream GridCraft builds, not SigmaGrid builds**. See the
+[upstream releases](https://github.com/storytold/gridcraft/releases) for downloads and release notes.
+`<ver>` in the filenames is the version number, and `SHA256SUMS.txt` lists the release checksums.
 
 ### Windows
 
@@ -316,11 +312,10 @@ Current prebuilt FreeBSD downloads require FreeBSD 15.1 or later; they are not c
 |---|---|---|
 | Static site | `gridcraft-web-<ver>.zip` | Runs in a modern browser; host it on any static server |
 
-## The Crafting Apps
+## Upstream project
 
-GridCraft is one of the **Crafting Apps**: free, open-source creative tools from the
-[ArtCraft](https://getartcraft.com/) team, each written from scratch in Rust and each able to
-stand on its own.
+[GridCraft](https://github.com/storytold/gridcraft) is the upstream project.
+Development of the SigmaGrid edition takes place at [OpenW4/SigmaGrid](https://github.com/OpenW4/SigmaGrid).
 
 | | App | What it's for | Code | Learn more |
 |:-:|---|---|---|---|
@@ -341,7 +336,7 @@ stand on its own.
 | <img src="https://raw.githubusercontent.com/storytold/craft-anything/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.craft-anything.png" alt="" width="32" height="32"> | **Craft Anything** | See how any software works, then build your own | [GitHub](https://github.com/storytold/craft-anything) | [Website](https://getartcraft.com/apps/craft-anything) |
 | <img src="https://raw.githubusercontent.com/tangency-labs/solidcraft/main/assets/icons/app/linux/exports/hicolor/64x64/apps/io.tangencylabs.solidcraft.png" alt="" width="32" height="32"> | **SolidCraft** | Parametric 3D CAD by Tangency Labs (community app) | [GitHub](https://github.com/tangency-labs/solidcraft) | |
 
-And [**ArtCraft**](https://getartcraft.com/) itself, our AI image and video studio for artists who want real control.
+The projects listed here belong to the upstream ecosystem, not to SigmaOffice.
 
 <br>
 
@@ -349,13 +344,11 @@ And [**ArtCraft**](https://getartcraft.com/) itself, our AI image and video stud
   <a href="https://discord.gg/artcraft"><img alt="Join the ArtCraft community on Discord" src="https://img.shields.io/badge/Join%20us%20on%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="40"></a>
 </p>
 
-<h3 align="center">Come make things with us</h3>
+<h3 align="center">Upstream community</h3>
 
 <p align="center">
-  Our Discord is where artists of every kind hang out: people who paint, shoot, draw, cut film,
-  set type, and people still figuring out what they like to make. Share what you're working on,
-  ask for help, tell us what's broken, or tell us what you wish these tools could do.
-  Whatever your medium and however long you've been at it, you're welcome here.
+  For SigmaGrid feedback, use the <a href="https://github.com/OpenW4/SigmaGrid/issues">OpenW4 issue tracker</a>.
+  The links below are for the upstream project.
 </p>
 
 <p align="center">
@@ -367,8 +360,9 @@ And [**ArtCraft**](https://getartcraft.com/) itself, our AI image and video stud
 
 ## License and credits
 
-GridCraft is dual-licensed under [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE), at your option.
-Copyright (c) 2026 ArtCraft Team and the GridCraft contributors. Required notices are in [NOTICE](NOTICE).
+SigmaGrid is dual-licensed under [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE), at your option.
+The SigmaGrid icon kit is by OpenW4. The original GridCraft code is copyright (c) 2026
+ArtCraft Team and the GridCraft contributors. Required notices are in [NOTICE](NOTICE).
 
 Bundled fonts, icons, images and other assets keep their own open licenses; each one is listed
 with its author, source and license in [ATTRIBUTION.md](ATTRIBUTION.md).
@@ -381,10 +375,3 @@ The ArtCraft name, wordmark and logos in [`docs/brand/`](docs/brand/) are tradem
 ArtCraft Team and are not covered by this license. They may be used only unmodified, and only as
 part of this repository and GridCraft, under [`docs/brand/LICENSE-brand.txt`](docs/brand/LICENSE-brand.txt).
 Forks and modified versions must remove them.
-
-<br>
-
-<p align="center">
-  <a href="https://getartcraft.com/"><img alt="ArtCraft" src="docs/brand/artcraft-mark.svg" width="28"></a><br>
-  <sub>Made by the <a href="https://getartcraft.com/">ArtCraft</a> team and community.</sub>
-</p>
